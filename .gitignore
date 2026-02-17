@@ -1,0 +1,9 @@
+node_modules
+.target
+target
+.yarn
+.next
+.DS_Store
+frontend/.next
+frontend/node_modules
+*.log

@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #0f172a; color: #e2e8f0; }
+main { max-width: 980px; margin: 0 auto; padding: 24px; }
+.card { background: #1e293b; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+button { background: #0ea5e9; border: 0; color: white; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+button.secondary { background: #475569; }
+button.danger { background: #ef4444; }
+input, select { background: #0b1220; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 8px; }
+.small { color: #94a3b8; font-size: 12px; }
+.list-item { padding: 10px; border-bottom: 1px solid #334155; }
+.positive { color: #22c55e; }
+.negative { color: #ef4444; }
+.danger { color: #fecaca; }
